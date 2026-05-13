@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+
+# Keep the private model implementation local while testing checkpoints.
+mbseg_model.py
+MBSeg.py
